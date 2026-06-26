@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🧠 Memory Card Game</h1>
+    <p class="subtitle">Flip the cards and find all the matching pairs!</p>
+
+    <div class="stats">
+        <div class="stat">Moves<span id="moves">0</span></div>
+        <div class="stat">Matches<span id="matches">0</span></div>
+        <div class="stat">Time<span id="timer">00:00</span></div>
+    </div>
+
+    <div class="controls">
+        <select id="difficulty">
+            <option value="4">Easy (4x2)</option>
+            <option value="6" selected>Medium (4x3)</option>
+            <option value="8">Hard (4x4)</option>
+        </select>
+        <button id="restartBtn">🔄 Restart</button>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="win-message" id="winMessage">
+        <h2>🎉 You won!</h2>
+        <p id="winStats"></p>
+    </div>
+
+    <footer>Click "Restart" anytime to shuffle a new board.</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
